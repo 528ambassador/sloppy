@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="North Coffee — уютная кофейня с хорошим кофе и свежей выпечкой.">
+  <title>North Coffee — кофе рядом</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#">north<span>.</span></a>
+    <nav aria-label="Основная навигация">
+      <a href="#about">О нас</a>
+      <a href="#menu">Меню</a>
+      <a href="#visit">Контакты</a>
+    </nav>
+    <a class="header-button" href="#visit">Найти нас</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">КОФЕ • ВСТРЕЧИ • ХОРОШЕЕ НАСТРОЕНИЕ</p>
+        <h1>Твой маленький<br><em>перерыв</em> от большого мира.</h1>
+        <p class="lead">Свежий кофе, тёплая выпечка и место, где можно просто выдохнуть.</p>
+        <a class="button" href="#menu">Посмотреть меню <span>↗</span></a>
+      </div>
+      <div class="hero-art" role="img" aria-label="Иллюстрация чашки кофе">
+        <div class="sun"></div>
+        <div class="coffee-bean bean-one"></div>
+        <div class="coffee-bean bean-two"></div>
+        <div class="cup"><div class="coffee"></div><div class="handle"></div></div>
+        <div class="art-caption">slow mornings<br>since 2024</div>
+      </div>
+    </section>
+
+    <section class="intro" id="about">
+      <p class="eyebrow">ПРИЯТНО ПОЗНАКОМИТЬСЯ</p>
+      <h2>Не просто кофе.<br><em>Небольшая пауза.</em></h2>
+      <p>Мы верим, что хороший день начинается с простых вещей: любимого напитка, приятной музыки и людей рядом. Заходи один или с друзьями — для тебя всегда найдётся место.</p>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="section-heading">
+        <div><p class="eyebrow">ЧТО-ТО ВКУСНОЕ</p><h2>Наши <em>любимчики</em></h2></div>
+        <p>Просто, честно и приготовлено с заботой.</p>
+      </div>
+      <div class="menu-grid">
+        <article class="menu-card"><div class="menu-icon">☕</div><div><h3>Капучино</h3><p>Эспрессо, молоко и мягкая пенка</p></div><strong>€3.50</strong></article>
+        <article class="menu-card"><div class="menu-icon">🍵</div><div><h3>Матча-латте</h3><p>Нежная матча на выбор молока</p></div><strong>€4.20</strong></article>
+        <article class="menu-card"><div class="menu-icon">🥐</div><div><h3>Круассан</h3><p>Слоёный, хрустящий, свежий</p></div><strong>€2.80</strong></article>
+        <article class="menu-card"><div class="menu-icon">🍰</div><div><h3>Чизкейк</h3><p>Кремовый десерт к кофе</p></div><strong>€4.50</strong></article>
+      </div>
+    </section>
+
+    <section class="visit" id="visit">
+      <div><p class="eyebrow">ЗАГЛЯДЫВАЙ</p><h2>Кофе уже<br><em>ждёт тебя.</em></h2></div>
+      <div class="visit-info">
+        <p><strong>Адрес</strong><br>Твой город, Центральная улица, 12</p>
+        <p><strong>Часы работы</strong><br>Пн–Пт: 08:00–18:00<br>Сб–Вс: 09:00–17:00</p>
+        <a class="button button-light" href="mailto:hello@example.com">Написать нам <span>↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer><a class="logo" href="#">north<span>.</span></a><p>Сделано с любовью и кофе © <span id="year"></span></p><a href="#">Наверх ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
